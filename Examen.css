@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.container-icon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #333;
+    padding: 10px;
+    color: white;
+}
+
+.icon-cart, .icon-close {
+    width: 24px;
+    height: 24px;
+    fill: white;
+}
+
+.count-products {
+    background-color: #ff6d00;
+    color: white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.container-cart-products-hidden-cart {
+    display: flex;
+    align-items: center;
+}
+
+.cart-product {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.info-cart-product {
+    flex: 1;
+}
+
+.cart-total {
+    text-align: right;
+}
+
+.item {
+    background-color: white;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.item figure {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.item img {
+    max-width: 100%;
+    max-height: 150px;
+}
+
+.item h2 {
+    font-size: 18px;
+    color: #333;
+    margin: 0;
+}
+
+.item .price {
+    font-size: 16px;
+    color: #ff6d00;
+}
+
+.item button {
+    background-color: #ff6d00;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#carrito {
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.producto-carrito {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.eliminar-item {
+    background-color: #ff6d00;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#total-pagar {
+    font-size: 20px;
+    color: #ff6d00;
+    font-weight: bold;
+}
+
+.container-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
